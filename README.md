@@ -11,7 +11,7 @@ In this repo, some shader errors and leaks are fixed. The project is upgraded to
 
 Shader Graph materials are used by the meshes in both rasterization and ray tracing. 
 
-In RenderMeshInstancedIndirect, for the animated spheres, the SG will use per-instance colors that are passes from C# using the [_SphereData](Assets/RenderMeshIndirect/Shaders/InstancedVertexPosition.cginc) StructuredBuffer.
+In RenderMeshInstancedIndirect, for the animated spheres, the SG will use per-instance colors that are passed from C# using the [_SphereData](Assets/RenderMeshIndirect/Shaders/InstancedVertexPosition.cginc) StructuredBuffer.
 
 ## Setup and Interaction
 
